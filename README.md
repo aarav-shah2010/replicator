@@ -1,5 +1,8 @@
 # Replicator
 
+> **Live Demo:** [aarav-replicator.vercel.app](https://aarav-replicator.vercel.app) — Live interactive paper-UI demo
+
+
 Draw buttons and sliders on paper. Point at them, and they work.
 
 Replicator watches a sheet of paper through a camera, works out what you drew, and lets you operate it with a finger or a pen. A page with ▶, a line called VOLUME and a box called MUTE becomes a music player. Say “make the dial change the speed”, and it does.
