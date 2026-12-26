@@ -1,0 +1,4 @@
+native/words
+native/fonts
+node_modules/
+.DS_Store

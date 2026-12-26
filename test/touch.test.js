@@ -1,0 +1,9 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { apply } from '../src/vision/geometry.js';
+import { live, over } from './helpers/camera.js';
+
+test('the page is followed while it moves', () => { const { s, cam, go } = live('media', 'phone'); for (let i = 1; i <= 12; i++) { cam.pose({ dx: i * 1.5, dy: -i, turn: i * 0.01 }); go(null); assert.equal(s.state, 'live'); const [x, y] = apply(s.tracker.H, 60, 40), [X, Y] = cam.project([60, 40, 0]); assert.ok(Math.hypot(x - X, y - Y) < 2.5, `step ${i}`); } });
+test('passing over controls presses nothing', () => { const { go } = live('calculator', 'overhead'), heard = []; for (let k = 0; k < 4; k++) for (let i = 0; i <= 12; i++) heard.push(...go({ x: 30 + i * 19, y: 40 + k * 45, z: 12, angle: 0, pen: false }).events); assert.deepEqual(heard, []); });
+test('a slider follows the finger and keeps its value when the finger lifts', () => { const { go, find } = live('media', 'overhead'), c = find('VOLUME'), [a, b] = c.track, y = a[1], at = (f) => ({ x: a[0] + (b[0] - a[0]) * f, y, z: 1, angle: 0, pen: false }); let v = null; const go1 = (h) => { for (const e of go(h).events) if (e.type === 'change') v = e.value; }; for (let i = 0; i < 10; i++) go1(at(0.3)); for (let i = 0; i <= 14; i++) go1(at(0.3 + 0.03 * i)); for (let i = 0; i < 6; i++) go1(at(0.72)); assert.ok(Math.abs(v - 0.72) < 0.05, `${v}`); for (let i = 0; i < 6; i++) go1(null); assert.ok(Math.abs(v - 0.72) < 0.06, `${v}`); });
+test('a page that leaves the picture stops everything and is found again', () => { const { s, cam, go, find } = live('media', 'overhead'); const c = find('MUTE'); cam.pose({ dx: 900 }); let r; for (let i = 0; i < 4; i++) r = go(over(c)); assert.equal(r.state, 'lost'); assert.deepEqual(r.events, []); cam.pose({ dx: 4, dy: 3 }); for (let i = 0; i < 25 && r.state !== 'live'; i++) r = go(null); assert.equal(r.state, 'live'); });

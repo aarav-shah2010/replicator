@@ -1,0 +1,16 @@
+{
+  "name": "replicator",
+  "version": "0.1.0",
+  "description": "Draw buttons, sliders and dials on paper, show them to a camera, and they work.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test 'test/**/*.test.js'",
+    "bench": "node bench/run.js",
+    "helper": "swiftc -O native/words.swift -o native/words",
+    "train": "node tools/train-letters.js"
+  }
+}

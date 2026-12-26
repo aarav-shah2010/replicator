@@ -1,0 +1,453 @@
+{
+ "seeds": {
+  "pages": [
+   5000,
+   5159
+  ],
+  "sessions": [
+   500,
+   523
+  ]
+ },
+ "when": "2026-12-25",
+ "machine": "Apple M5",
+ "loadBefore": 4.6,
+ "pages": {
+  "all": {
+   "sheets": 160,
+   "sheetsFound": 160,
+   "rightWayUp": 160,
+   "controls": 777,
+   "found": 776,
+   "rightKind": 776,
+   "rightLabel": 761,
+   "invented": 9,
+   "centreOff": [
+    0.412,
+    0.914
+   ]
+  },
+  "byView": {
+   "desk": {
+    "sheets": 40,
+    "sheetsFound": 40,
+    "rightWayUp": 40,
+    "controls": 192,
+    "found": 192,
+    "rightKind": 192,
+    "rightLabel": 191,
+    "invented": 0,
+    "centreOff": [
+     0.345,
+     0.714
+    ]
+   },
+   "overhead": {
+    "sheets": 40,
+    "sheetsFound": 40,
+    "rightWayUp": 40,
+    "controls": 205,
+    "found": 205,
+    "rightKind": 205,
+    "rightLabel": 201,
+    "invented": 1,
+    "centreOff": [
+     0.431,
+     0.942
+    ]
+   },
+   "phone": {
+    "sheets": 40,
+    "sheetsFound": 40,
+    "rightWayUp": 40,
+    "controls": 188,
+    "found": 187,
+    "rightKind": 187,
+    "rightLabel": 183,
+    "invented": 4,
+    "centreOff": [
+     0.48,
+     0.973
+    ]
+   },
+   "upright": {
+    "sheets": 40,
+    "sheetsFound": 40,
+    "rightWayUp": 40,
+    "controls": 192,
+    "found": 192,
+    "rightKind": 192,
+    "rightLabel": 186,
+    "invented": 4,
+    "centreOff": [
+     0.424,
+     1.038
+    ]
+   }
+  },
+  "byLight": {
+   "dim": {
+    "sheets": 40,
+    "sheetsFound": 40,
+    "rightWayUp": 40,
+    "controls": 194,
+    "found": 194,
+    "rightKind": 194,
+    "rightLabel": 193,
+    "invented": 1,
+    "centreOff": [
+     0.413,
+     0.932
+    ]
+   },
+   "even": {
+    "sheets": 40,
+    "sheetsFound": 40,
+    "rightWayUp": 40,
+    "controls": 195,
+    "found": 195,
+    "rightKind": 195,
+    "rightLabel": 188,
+    "invented": 3,
+    "centreOff": [
+     0.43,
+     0.853
+    ]
+   },
+   "side": {
+    "sheets": 40,
+    "sheetsFound": 40,
+    "rightWayUp": 40,
+    "controls": 200,
+    "found": 199,
+    "rightKind": 199,
+    "rightLabel": 195,
+    "invented": 4,
+    "centreOff": [
+     0.371,
+     0.901
+    ]
+   },
+   "warm": {
+    "sheets": 40,
+    "sheetsFound": 40,
+    "rightWayUp": 40,
+    "controls": 188,
+    "found": 188,
+    "rightKind": 188,
+    "rightLabel": 185,
+    "invented": 1,
+    "centreOff": [
+     0.457,
+     1.031
+    ]
+   }
+  },
+  "byDesk": {
+   "dark": {
+    "sheets": 48,
+    "sheetsFound": 48,
+    "rightWayUp": 48,
+    "controls": 240,
+    "found": 240,
+    "rightKind": 240,
+    "rightLabel": 234,
+    "invented": 3,
+    "centreOff": [
+     0.365,
+     0.836
+    ]
+   },
+   "grey": {
+    "sheets": 40,
+    "sheetsFound": 40,
+    "rightWayUp": 40,
+    "controls": 197,
+    "found": 197,
+    "rightKind": 197,
+    "rightLabel": 191,
+    "invented": 3,
+    "centreOff": [
+     0.422,
+     0.914
+    ]
+   },
+   "pale": {
+    "sheets": 32,
+    "sheetsFound": 32,
+    "rightWayUp": 32,
+    "controls": 158,
+    "found": 158,
+    "rightKind": 158,
+    "rightLabel": 158,
+    "invented": 0,
+    "centreOff": [
+     0.436,
+     0.985
+    ]
+   },
+   "wood": {
+    "sheets": 40,
+    "sheetsFound": 40,
+    "rightWayUp": 40,
+    "controls": 182,
+    "found": 181,
+    "rightKind": 181,
+    "rightLabel": 178,
+    "invented": 3,
+    "centreOff": [
+     0.393,
+     0.914
+    ]
+   }
+  },
+  "byKind": {
+   "button": {
+    "controls": 325,
+    "found": 324,
+    "rightKind": 324,
+    "rightLabel": 321
+   },
+   "slider": {
+    "controls": 240,
+    "found": 240,
+    "rightKind": 240,
+    "rightLabel": 237
+   },
+   "dial": {
+    "controls": 111,
+    "found": 111,
+    "rightKind": 111,
+    "rightLabel": 105
+   },
+   "toggle": {
+    "controls": 101,
+    "found": 101,
+    "rightKind": 101,
+    "rightLabel": 98
+   }
+  }
+ },
+ "touch": {
+  "all": {
+   "sessions": 24,
+   "failed": 0,
+   "wanted": 152,
+   "registered": 152,
+   "repeats": 0,
+   "accidental": 0,
+   "carelessSeconds": 45.8,
+   "totalSeconds": 267,
+   "tipOff": [
+    1.336,
+    2.538
+   ],
+   "dwellToPress": [
+    319.053,
+    395.499
+   ],
+   "sliderOff": [
+    0.007,
+    0.013
+   ],
+   "lostFrames": 0
+  },
+  "byView": {
+   "desk": {
+    "sessions": 6,
+    "failed": 0,
+    "wanted": 38,
+    "registered": 38,
+    "repeats": 0,
+    "accidental": 0,
+    "carelessSeconds": 11.5,
+    "totalSeconds": 66,
+    "tipOff": [
+     1.027,
+     1.949
+    ],
+    "dwellToPress": [
+     362.808,
+     402.424
+    ],
+    "sliderOff": [
+     0.007,
+     0.007
+    ],
+    "lostFrames": 0
+   },
+   "overhead": {
+    "sessions": 6,
+    "failed": 0,
+    "wanted": 38,
+    "registered": 38,
+    "repeats": 0,
+    "accidental": 0,
+    "carelessSeconds": 11.8,
+    "totalSeconds": 69,
+    "tipOff": [
+     1.248,
+     2.243
+    ],
+    "dwellToPress": [
+     277.737,
+     314.673
+    ],
+    "sliderOff": [
+     0.004,
+     0.004
+    ],
+    "lostFrames": 0
+   },
+   "phone": {
+    "sessions": 6,
+    "failed": 0,
+    "wanted": 38,
+    "registered": 38,
+    "repeats": 0,
+    "accidental": 0,
+    "carelessSeconds": 11,
+    "totalSeconds": 66,
+    "tipOff": [
+     1.62,
+     3.005
+    ],
+    "dwellToPress": [
+     346.123,
+     394.845
+    ],
+    "sliderOff": [
+     0.013,
+     0.013
+    ],
+    "lostFrames": 0
+   },
+   "upright": {
+    "sessions": 6,
+    "failed": 0,
+    "wanted": 38,
+    "registered": 38,
+    "repeats": 0,
+    "accidental": 0,
+    "carelessSeconds": 11.5,
+    "totalSeconds": 67,
+    "tipOff": [
+     1.382,
+     2.203
+    ],
+    "dwellToPress": [
+     248.045,
+     319.053
+    ],
+    "sliderOff": [
+     0.007,
+     0.007
+    ],
+    "lostFrames": 0
+   }
+  },
+  "byLight": {
+   "dim": {
+    "sessions": 6,
+    "failed": 0,
+    "wanted": 38,
+    "registered": 38,
+    "repeats": 0,
+    "accidental": 0,
+    "carelessSeconds": 10.9,
+    "totalSeconds": 68,
+    "tipOff": [
+     1.165,
+     2.144
+    ],
+    "dwellToPress": [
+     323.004,
+     383.733
+    ],
+    "sliderOff": [
+     0.004,
+     0.004
+    ],
+    "lostFrames": 0
+   },
+   "even": {
+    "sessions": 6,
+    "failed": 0,
+    "wanted": 38,
+    "registered": 38,
+    "repeats": 0,
+    "accidental": 0,
+    "carelessSeconds": 11.5,
+    "totalSeconds": 66,
+    "tipOff": [
+     1.389,
+     2.949
+    ],
+    "dwellToPress": [
+     335.227,
+     394.845
+    ],
+    "sliderOff": [
+     0.013,
+     0.013
+    ],
+    "lostFrames": 0
+   },
+   "side": {
+    "sessions": 6,
+    "failed": 0,
+    "wanted": 38,
+    "registered": 38,
+    "repeats": 0,
+    "accidental": 0,
+    "carelessSeconds": 11,
+    "totalSeconds": 65,
+    "tipOff": [
+     1.35,
+     2.45
+    ],
+    "dwellToPress": [
+     322.509,
+     411.104
+    ],
+    "sliderOff": [
+     0.013,
+     0.013
+    ],
+    "lostFrames": 0
+   },
+   "warm": {
+    "sessions": 6,
+    "failed": 0,
+    "wanted": 38,
+    "registered": 38,
+    "repeats": 0,
+    "accidental": 0,
+    "carelessSeconds": 12.4,
+    "totalSeconds": 68,
+    "tipOff": [
+     1.466,
+     2.329
+    ],
+    "dwellToPress": [
+     307.083,
+     362.137
+    ],
+    "sliderOff": [
+     0.003,
+     0.003
+    ],
+    "lostFrames": 0
+   }
+  }
+ },
+ "alone": {
+  "frameMs": [
+   41.288,
+   62.659
+  ],
+  "readMs": 724.707
+ },
+ "missed": [],
+ "seconds": 187
+}

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="key" content="%KEY%">
+<title>Replicator</title>
+<link rel="icon" href="/web/icon.svg">
+<link rel="stylesheet" href="/web/style.css">
+<script type="module" src="/web/app.js"></script>
+</head>
+<body>
+<header>
+  <h1>Replicator</h1>
+  <p id="lede">Draw buttons and sliders on paper. Point at them, and they work.</p>
+  <div class="source" role="group" aria-label="Where the picture comes from">
+    <button id="practice" aria-pressed="true">Practice page</button>
+    <button id="camera" aria-pressed="false">My camera</button>
+  </div>
+</header>
+
+<main>
+  <section class="mat" aria-label="Your page">
+    <div id="status" role="status" aria-live="polite"></div>
+    <div class="desk" id="desk">
+      <canvas id="paper" tabindex="0" aria-label="A copy of your page. Use the arrow keys to move between controls and space to press."></canvas>
+      <div id="invite" hidden></div>
+    </div>
+    <div class="tools">
+      <div class="practice-only group">
+        <label>Page <select id="page"><option value="media">Music player</option><option value="timer">Timer</option><option value="calculator">Calculator</option><option value="blank">Blank, I'll draw</option></select></label>
+        <label>Camera <select id="view"><option value="overhead">Above the page</option><option value="phone">Phone at an angle</option><option value="desk">Laptop, lid tipped down</option><option value="upright">Page held up to it</option></select></label>
+        <label>Light <select id="light"><option value="even">Even</option><option value="warm">Warm lamp</option><option value="side">From one side</option><option value="dim">Dim</option></select></label>
+        <button id="draw" aria-pressed="false">Draw on it</button>
+      </div>
+      <div class="camera-only group" hidden>
+        <label>Camera <select id="device"></select></label>
+      </div>
+      <div class="group">
+        <button id="again">Read the page again</button>
+        <button id="line-up">Line up my finger</button>
+      </div>
+    </div>
+    <figure class="eye"><canvas id="eye"></canvas><video id="video" playsinline muted hidden></video><figcaption id="eye-note">What the camera sees</figcaption></figure>
+  </section>
+
+  <aside>
+    <section id="apps" aria-label="What the page is operating"></section>
+    <section class="tell" aria-labelledby="tell-title">
+      <h2 id="tell-title">Say what things should do</h2>
+      <form id="say"><input id="words" autocomplete="off" maxlength="600" aria-label="An instruction" placeholder="Make the dial change the speed"><button type="button" id="mic">Speak</button><button>Do it</button></form>
+      <p id="reply" role="status" aria-live="polite">Talk about one control, or describe the whole page.</p>
+    </section>
+    <section aria-labelledby="list-title">
+      <h2 id="list-title">On your page</h2>
+      <ol id="list"></ol>
+      <div class="under"><button id="undo" disabled>Undo the last change</button><button id="think" hidden>Ask the local model</button></div>
+      <details id="mac" hidden><summary>Let the page reach outside this window</summary><div id="permits"></div></details>
+      <details><summary>See the page as data</summary><pre id="data" tabindex="0"></pre></details>
+    </section>
+  </aside>
+</main>
+<dialog id="ask"><p id="ask-text"></p><form method="dialog"><button value="no">Not now</button><button value="yes" id="ask-yes" class="main">Continue</button></form></dialog>
+</body>
+</html>
