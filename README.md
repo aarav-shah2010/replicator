@@ -83,3 +83,7 @@ There are no dependencies. Please keep it that way unless something truly needs 
 ## Licence
 
 [MIT](LICENSE)
+
+---
+
+Author: [Aarav Shah](https://github.com/aarav-shah2010) (`aarav-shah2010`)
